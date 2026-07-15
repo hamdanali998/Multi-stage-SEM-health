@@ -1,0 +1,153 @@
+lavaan 0.6-21 ended normally after 60 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        41
+
+                                                  Used       Total
+  Number of observations                         49703       49968
+  Number of missing patterns                       175            
+
+Model Test User Model:
+                                               Standard      Scaled
+  Test Statistic                              22368.762   16812.722
+  Degrees of freedom                                 80          80
+  P-value (Chi-square)                            0.000       0.000
+  Scaling correction factor                                   1.330
+    Yuan-Bentler correction (Mplus variant)                        
+
+Model Test Baseline Model:
+
+  Test statistic                            209434.660  134937.243
+  Degrees of freedom                                99          99
+  P-value                                        0.000       0.000
+  Scaling correction factor                                  1.552
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.894       0.876
+  Tucker-Lewis Index (TLI)                       0.868       0.846
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.894
+  Robust Tucker-Lewis Index (TLI)                            0.868
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)           -1143810.344 -1143810.344
+  Scaling correction factor                                   2.016
+      for the MLR correction                                       
+  Loglikelihood unrestricted model (H1)   -1132625.963 -1132625.963
+  Scaling correction factor                                   1.563
+      for the MLR correction                                       
+                                                                   
+  Akaike (AIC)                             2287702.689  2287702.689
+  Bayesian (BIC)                           2288064.055  2288064.055
+  Sample-size adjusted Bayesian (SABIC)    2287933.757  2287933.757
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.075       0.065
+  90 Percent confidence interval - lower         0.074       0.064
+  90 Percent confidence interval - upper         0.076       0.066
+  P-value H_0: RMSEA <= 0.050                    0.000       0.000
+  P-value H_0: RMSEA >= 0.080                    0.000       0.000
+                                                                  
+  Robust RMSEA                                               0.075
+  90 Percent confidence interval - lower                     0.074
+  90 Percent confidence interval - upper                     0.076
+  P-value H_0: Robust RMSEA <= 0.050                         0.000
+  P-value H_0: Robust RMSEA >= 0.080                         0.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.052       0.052
+
+Parameter Estimates:
+
+  Standard errors                             Sandwich
+  Information bread                           Observed
+  Observed information based on                Hessian
+
+Latent Variables:
+                      Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  contact =~                                                               
+    contact1             1.000                               1.472    0.672
+    contact2             0.727    0.012   62.830    0.000    1.070    0.344
+    contact3             1.140    0.012   95.203    0.000    1.679    0.643
+    contact4             1.143    0.015   74.305    0.000    1.683    0.764
+    contact5             0.956    0.015   62.880    0.000    1.408    0.680
+  hygiene =~                                                               
+    hygiene1             1.000                               2.098    0.897
+    hygiene2             0.985    0.004  270.715    0.000    2.066    0.903
+    hygiene3             0.604    0.007   80.901    0.000    1.266    0.615
+    hygiene4             0.784    0.008  101.423    0.000    1.645    0.496
+    hygiene5             0.555    0.008   70.997    0.000    1.165    0.455
+  health_behaviour =~                                                      
+    contact              1.000                               0.831    0.831
+    hygiene              1.015    0.015   65.693    0.000    0.592    0.592
+
+Regressions:
+                     Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  health_cond ~                                                           
+    openmnd_c  (c)      0.206    0.012   17.861    0.000    0.206    0.119
+    hlth_bhvr  (b)      0.115    0.012    9.362    0.000    0.141    0.067
+    hmlty_scr          -0.107    0.009  -11.507    0.000   -0.107   -0.065
+  health_behaviour ~                                                      
+    openmnd_c (a1)      0.214    0.007   32.106    0.000    0.175    0.212
+    policy_c  (a2)      0.369    0.006   58.794    0.000    0.302    0.631
+    open_plcy (a3)     -0.046    0.003  -15.358    0.000   -0.038   -0.116
+    hmlty_scr           0.089    0.006   16.155    0.000    0.073    0.093
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .contact1          8.504    0.009  957.049    0.000    8.504    3.880
+   .contact2          7.646    0.014  560.510    0.000    7.646    2.460
+   .contact3          8.007    0.011  725.843    0.000    8.007    3.068
+   .contact4          8.547    0.009  926.499    0.000    8.547    3.880
+   .contact5          9.127    0.009 1056.848    0.000    9.127    4.406
+   .hygiene1          8.151    0.010  814.194    0.000    8.151    3.484
+   .hygiene2          8.269    0.010  852.145    0.000    8.269    3.615
+   .hygiene3          8.797    0.008 1038.092    0.000    8.797    4.276
+   .hygiene4          6.492    0.014  447.924    0.000    6.492    1.959
+   .hygiene5          8.131    0.011  736.069    0.000    8.131    3.178
+   .health_cond       7.026    0.009  741.891    0.000    7.026    3.345
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .contact1          2.636    0.041   63.522    0.000    2.636    0.549
+   .contact2          8.516    0.071  119.367    0.000    8.516    0.881
+   .contact3          3.993    0.052   76.620    0.000    3.993    0.586
+   .contact4          2.019    0.040   50.460    0.000    2.019    0.416
+   .contact5          2.309    0.043   54.178    0.000    2.309    0.538
+   .hygiene1          1.073    0.026   41.827    0.000    1.073    0.196
+   .hygiene2          0.965    0.025   38.758    0.000    0.965    0.184
+   .hygiene3          2.630    0.033   79.100    0.000    2.630    0.621
+   .hygiene4          8.280    0.061  136.234    0.000    8.280    0.754
+   .hygiene5          5.190    0.054   95.288    0.000    5.190    0.793
+   .health_cond       4.325    0.029  147.319    0.000    4.325    0.981
+   .contact           0.671    0.021   31.528    0.000    0.309    0.309
+   .hygiene           2.859    0.047   61.430    0.000    0.649    0.649
+   .health_behavir    0.544    0.020   27.424    0.000    0.364    0.364
+
+R-Square:
+                   Estimate
+    contact1          0.451
+    contact2          0.119
+    contact3          0.414
+    contact4          0.584
+    contact5          0.462
+    hygiene1          0.804
+    hygiene2          0.816
+    hygiene3          0.379
+    hygiene4          0.246
+    hygiene5          0.207
+    health_cond       0.019
+    contact           0.691
+    hygiene           0.351
+    health_behavir    0.636
+
+Defined Parameters:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    indirect          0.025    0.003    9.039    0.000    0.025    0.014
+    direct            0.206    0.012   17.861    0.000    0.206    0.119
+    total             0.231    0.011   21.635    0.000    0.231    0.133

@@ -1,0 +1,95 @@
+regression : dependent : self rated health, independent : CRT composite
+control : age, sex
+
+Call:
+lm(formula = health_cond ~ crt_composite + age + sex, data = cleaned_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.3849 -1.2949  0.2867  1.6220  3.8229 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    7.6647393  0.0464683 164.945  < 2e-16 ***
+crt_composite  0.0200107  0.0197039   1.016  0.30984    
+age           -0.0135239  0.0005859 -23.083  < 2e-16 ***
+sex           -0.0562471  0.0185821  -3.027  0.00247 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.091 on 49964 degrees of freedom
+Multiple R-squared:  0.01057,	Adjusted R-squared:  0.01051 
+F-statistic: 177.9 on 3 and 49964 DF,  p-value: < 2.2e-16
+
+==================
+ regression : dependent : self rated health, independent : Open-Mindedness Scale
+control : age, sex
+
+Call:
+lm(formula = health_cond ~ openmind_scale + age + sex, data = cleaned_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.9445 -1.3289  0.3328  1.5018  4.4415 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)    
+(Intercept)     6.7973480  0.0612968  110.89  < 2e-16 ***
+openmind_scale  0.1566061  0.0080945   19.35  < 2e-16 ***
+age            -0.0136624  0.0005831  -23.43  < 2e-16 ***
+sex            -0.0524600  0.0184734   -2.84  0.00452 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.083 on 49964 degrees of freedom
+Multiple R-squared:  0.0179,	Adjusted R-squared:  0.01784 
+F-statistic: 303.6 on 3 and 49964 DF,  p-value: < 2.2e-16
+
+================
+ regression : dependent : self rated health, independent :contact composite
+ control : age, sex
+
+Call:
+lm(formula = health_cond ~ contact_composite + age + sex, data = cleaned_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.7356 -1.3270  0.3259  1.5505  4.8878 
+
+Coefficients:
+                    Estimate Std. Error t value Pr(>|t|)    
+(Intercept)        6.7819836  0.0611793 110.854  < 2e-16 ***
+contact_composite  0.1356469  0.0068696  19.746  < 2e-16 ***
+age               -0.0139795  0.0005835 -23.958  < 2e-16 ***
+sex               -0.0952856  0.0185824  -5.128 2.94e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.082 on 49964 degrees of freedom
+Multiple R-squared:  0.01821,	Adjusted R-squared:  0.01815 
+F-statistic: 308.9 on 3 and 49964 DF,  p-value: < 2.2e-16
+
+=============
+ regression : dependent : self rated health, independent :ctheory composite
+  control : age, sex
+
+
+Call:
+lm(formula = health_cond ~ theory_composite + age + sex, data = cleaned_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.4815 -1.2949  0.2982  1.5788  3.8626 
+
+Coefficients:
+                   Estimate Std. Error t value Pr(>|t|)    
+(Intercept)       7.6148110  0.0422440 180.258  < 2e-16 ***
+theory_composite  0.0200568  0.0031852   6.297 3.06e-10 ***
+age              -0.0132127  0.0005868 -22.518  < 2e-16 ***
+sex              -0.0564613  0.0185361  -3.046  0.00232 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.09 on 49964 degrees of freedom
+Multiple R-squared:  0.01133,	Adjusted R-squared:  0.01127 
+F-statistic: 190.9 on 3 and 49964 DF,  p-value: < 2.2e-16

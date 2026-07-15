@@ -1,0 +1,170 @@
+| Model            | Robust CFI | Robust TLI | Robust RMSEA |    SRMR
+|                  |            |            |              |           
+| Two-factor model |    0.995   |    0.990   |      0.035   |   0.025
+| One-factor model |    0.772   |    0.620   |      0.217   |   0.207
+
+
+
+lavaan 0.6-21 ended normally after 55 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        13
+
+                                                  Used       Total
+  Number of observations                          1498        1506
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                                18.370      36.687
+  Degrees of freedom                                 8           8
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.515
+  Shift parameter                                            1.014
+    simple second-order correction                                
+
+Model Test Baseline Model:
+
+  Test statistic                              2792.921    1761.210
+  Degrees of freedom                                15          15
+  P-value                                           NA       0.000
+  Scaling correction factor                                  1.591
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.996       0.984
+  Tucker-Lewis Index (TLI)                       0.993       0.969
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.995
+  Robust Tucker-Lewis Index (TLI)                            0.990
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.029       0.049
+  90 Percent confidence interval - lower         0.011       0.034
+  90 Percent confidence interval - upper         0.047       0.066
+  P-value H_0: RMSEA <= 0.050                    0.972       0.510
+  P-value H_0: RMSEA >= 0.080                    0.000       0.001
+                                                                  
+  Robust RMSEA                                               0.035
+  90 Percent confidence interval - lower                     0.024
+  90 Percent confidence interval - upper                     0.047
+  P-value H_0: Robust RMSEA <= 0.050                         0.981
+  P-value H_0: Robust RMSEA >= 0.080                         0.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.025       0.025
+
+Parameter Estimates:
+
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  openmind1 =~                                                          
+    omind2            1.000                               1.879    0.787
+    omind3            0.950    0.052   18.282    0.000    1.784    0.804
+    omind4            0.951    0.052   18.414    0.000    1.787    0.777
+  test_factor =~                                                        
+    omind1            1.000                               2.011    0.650
+    omind5            1.545    0.067   23.209    0.000    3.108    0.908
+    omind6            1.291    0.056   23.192    0.000    2.597    0.814
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  openmind1 ~~                                                          
+    test_factor       1.046    0.122    8.605    0.000    0.277    0.277
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .omind2            2.166    0.293    7.399    0.000    2.166    0.380
+   .omind3            1.745    0.193    9.040    0.000    1.745    0.354
+   .omind4            2.092    0.260    8.057    0.000    2.092    0.396
+   .omind1            5.535    0.288   19.243    0.000    5.535    0.578
+   .omind5            2.065    0.407    5.071    0.000    2.065    0.176
+   .omind6            3.446    0.370    9.302    0.000    3.446    0.338
+    openmind1         3.530    0.296   11.939    0.000    1.000    1.000
+    test_factor       4.046    0.302   13.395    0.000    1.000    1.000
+
+
+=========================
+
+lavaan 0.6-21 ended normally after 59 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        12
+
+                                                  Used       Total
+  Number of observations                          1498        1506
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               639.591     639.398
+  Degrees of freedom                                 9           9
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  1.006
+  Shift parameter                                            3.331
+    simple second-order correction                                
+
+Model Test Baseline Model:
+
+  Test statistic                              2792.921    1761.210
+  Degrees of freedom                                15          15
+  P-value                                           NA       0.000
+  Scaling correction factor                                  1.591
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.773       0.639
+  Tucker-Lewis Index (TLI)                       0.622       0.398
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.772
+  Robust Tucker-Lewis Index (TLI)                            0.620
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.216       0.216
+  90 Percent confidence interval - lower         0.202       0.202
+  90 Percent confidence interval - upper         0.231       0.231
+  P-value H_0: RMSEA <= 0.050                    0.000       0.000
+  P-value H_0: RMSEA >= 0.080                    1.000       1.000
+                                                                  
+  Robust RMSEA                                               0.217
+  90 Percent confidence interval - lower                     0.203
+  90 Percent confidence interval - upper                     0.231
+  P-value H_0: Robust RMSEA <= 0.050                         0.000
+  P-value H_0: Robust RMSEA >= 0.080                         1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.207       0.207
+
+Parameter Estimates:
+
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  openmind1 =~                                                          
+    omind2            1.000                               0.715    0.299
+    omind3            0.954    0.071   13.391    0.000    0.682    0.307
+    omind4            0.990    0.078   12.618    0.000    0.708    0.308
+    omind1            2.749    0.278    9.875    0.000    1.965    0.635
+    omind5            4.209    0.417   10.093    0.000    3.007    0.878
+    omind6            3.471    0.357    9.710    0.000    2.480    0.777
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .omind2            5.185    0.285   18.226    0.000    5.185    0.910
+   .omind3            4.464    0.245   18.255    0.000    4.464    0.906
+   .omind4            4.786    0.259   18.459    0.000    4.786    0.905
+   .omind1            5.721    0.294   19.489    0.000    5.721    0.597
+   .omind5            2.679    0.387    6.925    0.000    2.679    0.229
+   .omind6            4.041    0.358   11.279    0.000    4.041    0.396
+    openmind1         0.511    0.090    5.650    0.000    1.000    1.000

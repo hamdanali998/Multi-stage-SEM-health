@@ -1,0 +1,152 @@
+lavaan 0.6-21 ended normally after 223 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        67
+
+                                                  Used       Total
+  Number of observations                         42982       49968
+
+Model Test User Model:
+                                               Standard      Scaled
+  Test Statistic                              23969.350   28285.574
+  Degrees of freedom                                284         284
+  P-value (Unknown)                                  NA       0.000
+  Scaling correction factor                                   0.850
+  Shift parameter                                            87.811
+    simple second-order correction                                 
+
+Model Test Baseline Model:
+
+  Test statistic                            380706.683  142756.348
+  Degrees of freedom                               324         324
+  P-value                                           NA       0.000
+  Scaling correction factor                                  2.671
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.938       0.803
+  Tucker-Lewis Index (TLI)                       0.929       0.776
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.937
+  Robust Tucker-Lewis Index (TLI)                            0.929
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.044       0.048
+  90 Percent confidence interval - lower         0.044       0.047
+  90 Percent confidence interval - upper         0.045       0.048
+  P-value H_0: RMSEA <= 0.050                    1.000       1.000
+  P-value H_0: RMSEA >= 0.080                    0.000       0.000
+                                                                  
+  Robust RMSEA                                               0.044
+  90 Percent confidence interval - lower                     0.044
+  90 Percent confidence interval - upper                     0.045
+  P-value H_0: Robust RMSEA <= 0.050                         1.000
+  P-value H_0: Robust RMSEA >= 0.080                         0.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.047       0.047
+
+Parameter Estimates:
+
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  openmind =~                                                           
+    omind1            1.000                               0.827    0.286
+    omind2           -1.522    0.042  -36.118    0.000   -1.258   -0.587
+    omind3           -1.568    0.043  -36.391    0.000   -1.297   -0.666
+    omind4           -1.699    0.045  -37.810    0.000   -1.404   -0.731
+    omind5            1.414    0.034   42.076    0.000    1.169    0.432
+    omind6            1.442    0.031   45.797    0.000    1.192    0.431
+  crt =~                                                                
+    cgntv_rflctn_1    1.000                               0.239    0.369
+    cgntv_rflctn_2    1.136    0.061   18.600    0.000    0.271    0.377
+    cgntv_rflctn_3    1.530    0.088   17.366    0.000    0.365    0.472
+  contact =~                                                            
+    contact1          1.000                               1.603    0.734
+    contact2          0.709    0.012   57.827    0.000    1.137    0.369
+    contact3          1.032    0.010   98.502    0.000    1.655    0.640
+    contact4          0.955    0.010   95.760    0.000    1.532    0.705
+    contact5          0.763    0.010   74.633    0.000    1.224    0.600
+  hygiene =~                                                            
+    hygiene1          1.000                               1.719    0.735
+    hygiene2          0.994    0.006  169.775    0.000    1.709    0.748
+    hygiene3          0.903    0.010   94.377    0.000    1.553    0.751
+    hygiene4          1.127    0.012   93.409    0.000    1.937    0.581
+    hygiene5          0.834    0.011   79.289    0.000    1.434    0.560
+  policysupport =~                                                      
+    psupport1         1.000                               2.221    0.783
+    psupport2         0.993    0.006  158.256    0.000    2.204    0.838
+    psupport3         0.999    0.007  134.217    0.000    2.218    0.632
+    psupport4         0.880    0.007  128.871    0.000    1.954    0.838
+    psupport5         0.895    0.007  121.705    0.000    1.987    0.777
+
+Regressions:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  policysupport ~                                                       
+    crt               0.664    0.080    8.331    0.000    0.071    0.071
+    openmind         -0.606    0.022  -27.331    0.000   -0.226   -0.226
+    age              -0.004    0.001   -5.321    0.000   -0.002   -0.027
+    sex               0.427    0.023   18.775    0.000    0.193    0.097
+  hygiene ~                                                             
+    crt               0.632    0.067    9.415    0.000    0.088    0.088
+    openmind         -0.519    0.019  -27.340    0.000   -0.249   -0.249
+    age               0.003    0.001    5.538    0.000    0.002    0.030
+    sex               0.526    0.019   28.236    0.000    0.306    0.155
+  contact ~                                                             
+    crt               0.478    0.062    7.701    0.000    0.071    0.071
+    openmind         -0.777    0.023  -33.917    0.000   -0.400   -0.400
+    age               0.010    0.001   18.208    0.000    0.006    0.101
+    sex               0.486    0.018   26.875    0.000    0.303    0.154
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  openmind ~~                                                           
+    crt              -0.025    0.002  -10.816    0.000   -0.129   -0.129
+ .contact ~~                                                            
+   .hygiene           1.192    0.028   42.414    0.000    0.511    0.511
+   .policysupport     1.690    0.034   49.140    0.000    0.552    0.552
+ .hygiene ~~                                                            
+   .policysupport     1.611    0.033   48.944    0.000    0.461    0.461
+  age ~~                                                                
+    sex              -0.722    0.039  -18.378    0.000   -0.722   -0.089
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .omind1            7.696    0.054  143.739    0.000    7.696    0.918
+   .omind2            3.017    0.066   45.601    0.000    3.017    0.656
+   .omind3            2.105    0.056   37.398    0.000    2.105    0.556
+   .omind4            1.721    0.045   38.577    0.000    1.721    0.466
+   .omind5            5.969    0.079   75.258    0.000    5.969    0.814
+   .omind6            6.218    0.065   96.148    0.000    6.218    0.814
+   .cgntv_rflctn_1    0.361    0.005   79.766    0.000    0.361    0.864
+   .cgntv_rflctn_2    0.442    0.006   80.309    0.000    0.442    0.858
+   .cgntv_rflctn_3    0.465    0.009   51.980    0.000    0.465    0.777
+   .contact1          2.205    0.040   54.909    0.000    2.205    0.462
+   .contact2          8.225    0.077  106.788    0.000    8.225    0.864
+   .contact3          3.955    0.057   69.331    0.000    3.955    0.591
+   .contact4          2.379    0.044   53.908    0.000    2.379    0.504
+   .contact5          2.659    0.052   51.157    0.000    2.659    0.640
+   .hygiene1          2.515    0.041   60.691    0.000    2.515    0.460
+   .hygiene2          2.299    0.041   55.758    0.000    2.299    0.440
+   .hygiene3          1.865    0.035   52.810    0.000    1.865    0.436
+   .hygiene4          7.348    0.067  109.100    0.000    7.348    0.662
+   .hygiene5          4.493    0.060   74.920    0.000    4.493    0.686
+   .psupport1         3.105    0.050   62.506    0.000    3.105    0.386
+   .psupport2         2.054    0.038   53.598    0.000    2.054    0.297
+   .psupport3         7.387    0.066  112.537    0.000    7.387    0.600
+   .psupport4         1.624    0.033   48.864    0.000    1.624    0.298
+   .psupport5         2.596    0.043   60.384    0.000    2.596    0.397
+    openmind          0.683    0.030   22.669    0.000    1.000    1.000
+    crt               0.057    0.004   13.960    0.000    1.000    1.000
+   .contact           2.047    0.043   48.123    0.000    0.796    0.796
+   .hygiene           2.662    0.047   56.953    0.000    0.900    0.900
+   .policysupport     4.582    0.063   72.994    0.000    0.929    0.929
+    age             256.311    1.307  196.050    0.000  256.311    1.000
+    sex               0.256    0.001  472.712    0.000    0.256    1.000
